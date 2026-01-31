@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo-box">
+      <span class="chef">🍔</span>
+    </div>
+
+    <h2>Your Restaurant Menu</h2>
+    <p class="slogan">Your Slogan</p>
+
+    <div class="section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Your Orders</li>
+        <li>Wallet</li>
+        <li>Profile</li>
+        <li>Logout</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>More About Us</h3>
+      <ul>
+        <li>Our Blog</li>
+        <li>Upcoming Dishes</li>
+        <li>Our Story</li>
+        <li>Social Media Links</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <input type="text" placeholder="Search Food Item" />
+      <button class="red">Signup</button>
+      <button class="red">Login</button>
+    </div>
+
+    <!-- BANNER (NO IMAGE, NO ERROR) -->
+    <div class="banner">
+      <h1>Delicious Food Menu</h1>
+      <p>Weekend Special • Upto 50% OFF</p>
+    </div>
+
+    <h2 class="menu-title">Menu</h2>
+    <div id="menu-container" class="grid"></div>
+
+    <button class="order-btn" onclick="goToMenu()">Order Now</button>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  function goToMenu() {
+    window.location.href = "menu.html";
+  }
+</script>
+</body>
+</html>
